@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+dist/
+.vite/
+
+# Local downloaded media (never commit raw source audio/video)
+*.mp3
+*.mp4
+*.wav
+*.m4a
+.douyin-cache/
+
+# System & editor
+.DS_Store
+*.log
+.env
+.env.local
