@@ -2,6 +2,7 @@
 node_modules/
 dist/
 .vite/
+*.tsbuildinfo
 
 # Local downloaded media (never commit raw source audio/video)
 *.mp3
